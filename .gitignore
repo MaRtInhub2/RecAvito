@@ -1,0 +1,14 @@
+# Окружение и кэши
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Исходные данные, промежуточные таблицы и обученные модели
+data/
+work/
+models/
+submissions/
+*.parquet
+*.log
+*.pdf
